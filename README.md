@@ -1,0 +1,1 @@
+# Ak-ll-Ofiste-G-nl-k-Enerji-T-ketimi-Tahmini
